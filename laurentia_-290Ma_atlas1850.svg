@@ -52,6 +52,9 @@
 <polygon points="722.1,514.6 727.1,513.9 732.0,513.0 737.1,512.5 742.2,512.6 747.2,512.3 752.1,511.2 757.0,509.5 761.8,508.0 766.7,507.0 771.7,505.8 776.5,504.3 781.4,502.9 786.4,502.4 791.5,502.5 796.6,502.4 801.6,501.6 806.5,500.6 811.5,499.4 816.5,498.4 821.4,496.8 826.1,494.8 831.0,493.0 836.0,492.1 841.2,491.7 846.3,491.0 851.3,490.0 856.3,489.0 861.5,488.5 866.5,487.7 871.4,486.0 876.1,483.7 880.9,481.7 885.8,480.4 890.8,479.2 895.8,477.9 900.7,476.6 905.8,476.0 911.0,475.8 916.2,475.3 921.1,474.0 926.0,472.3 930.9,470.9 936.0,469.9 940.9,468.6 945.8,467.0 950.8,465.6 955.9,465.1 961.0,465.3 964.1,461.0 966.6,456.4 968.9,451.7 971.6,447.2 974.2,442.7 975.6,436.4 970.6,435.7 965.7,434.8 961.1,433.0 956.6,430.9 951.9,429.2 947.2,427.7 942.6,425.9 938.1,423.7 932.8,421.9 927.9,423.5 923.1,425.5 918.2,427.3 913.2,428.4 908.2,429.4 903.2,430.8 898.2,432.0 893.1,432.4 887.9,432.3 882.7,432.6 877.7,433.7 872.7,435.1 867.7,436.2 862.7,437.0 857.7,438.8 852.9,441.0 848.0,442.8 842.8,443.8 837.5,444.3 832.3,445.3 827.2,446.8 822.2,448.2 817.1,449.4 812.1,450.9 807.2,453.1 802.6,455.7 797.8,457.9 792.8,459.4 788.0,460.7 783.3,462.3 778.6,463.9 773.8,465.1 768.9,465.9 764.1,467.1 759.5,469.1 755.1,471.4 750.5,473.4 745.8,474.8 741.1,476.4 736.5,478.3 731.9,479.9 726.9,480.7 721.9,481.1 716.9,482.0 712.3,483.6 707.0,487.0 709.3,491.7 711.7,496.4 714.5,500.8 717.8,505.1 720.6,509.5 722.1,514.6" fill="#c9ab72" stroke="#6b5232" stroke-width="1.0"/>
 <polygon points="180.9,515.8 186.4,513.8 191.9,511.7 197.4,510.0 203.1,508.9 208.7,507.6 207.1,512.9 205.3,518.2 203.1,523.3 201.5,527.8 195.9,529.3 190.4,531.3 185.0,533.3 179.4,535.0 172.9,535.5 174.4,530.1 175.8,524.7 177.7,519.5 180.6,514.6" fill="#d6b478" stroke="#6b5232" stroke-width="0.9"/>
 <polygon points="159.6,465.5 164.8,463.7 170.0,461.7 175.3,460.0 180.2,458.3 177.8,463.3 176.0,468.6 174.6,474.0 173.5,479.2 168.3,481.1 163.1,483.1 158.0,485.4 151.3,486.1 152.9,480.8 155.2,475.7 157.5,470.6 159.5,465.4" fill="#d6b478" stroke="#6b5232" stroke-width="0.9"/>
+<polygon points="236.9,353.0 215.8,395.2 215.8,493.5 236.9,549.8 286.1,570.8 328.3,577.9 356.4,535.7 370.5,493.5 363.5,437.3 335.3,395.2 300.2,360.0" fill="#bd6f42" stroke="none" stroke-width="1.0" fill-opacity="0.16"/>
+<polygon points="440.8,528.7 497.1,507.6 546.3,507.6 595.5,500.6 637.7,493.5 672.9,479.5 701.0,458.4 686.9,437.3 637.7,444.4 581.5,458.4 525.2,479.5 469.0,507.6" fill="#7d9a5e" stroke="none" stroke-width="1.0" fill-opacity="0.2"/>
+<polygon points="694.0,303.8 722.1,296.8 757.3,272.2 792.4,240.6 827.6,212.5 841.6,184.4 806.5,163.3 743.2,177.3 686.9,205.5 651.8,240.6 623.7,268.7 602.6,289.8 616.6,300.3 637.7,309.4 641.2,314.4 648.3,324.9 665.8,315.8 679.9,309.4" fill="#93a39a" stroke="none" stroke-width="1.0" fill-opacity="0.2"/>
 <polygon points="243.9,395.2 328.3,381.1 370.5,416.3 335.3,458.4 265.0,444.4" fill="#bcd4dd" stroke="#8fb2bd" stroke-width="0.5" fill-opacity="0.5"/>
 <polygon points="398.6,310.9 454.9,307.3 511.1,310.9 532.2,317.9 504.1,339.0 483.0,367.1 461.9,388.1 433.8,370.6 405.7,339.0" fill="#bcd4dd" stroke="#8fb2bd" stroke-width="0.5" fill-opacity="0.5"/>
 <polygon points="342.4,549.8 398.6,542.7 426.8,521.7 384.6,514.6 349.4,521.7" fill="#bcd4dd" stroke="#8fb2bd" stroke-width="0.5" fill-opacity="0.5"/>
@@ -333,9 +336,12 @@
 <text x="247.4" y="361.4" font-family="Georgia, serif" font-size="8" fill="#5f4a2a" text-anchor="middle" font-style="italic">Sonoma</text>
 <text x="391.6" y="509.0" font-family="Georgia, serif" font-size="8" fill="#5f4a2a" text-anchor="middle" font-style="italic">Ouachitas</text>
 <text x="827.6" y="180.9" font-family="Georgia, serif" font-size="8.5" fill="#5f4a2a" text-anchor="middle" font-style="italic" font-weight="bold">Calédonides</text>
+<text x="324.8" y="492.1" font-family="Georgia, serif" font-size="8.5" fill="#8a4a28" text-anchor="middle" font-style="italic">ceinture aride</text>
+<text x="546.3" y="452.8" font-family="Georgia, serif" font-size="8.5" fill="#4c5a33" text-anchor="middle" font-style="italic">ceinture humide</text>
+<text x="679.9" y="254.6" font-family="Georgia, serif" font-size="8.5" fill="#55605a" text-anchor="middle" font-style="italic">zone tempérée</text>
 <circle cx="117.352" cy="563.8133333333333" r="44" fill="none" stroke="#3a2c18" stroke-width="1"/><circle cx="117.352" cy="563.8133333333333" r="38" fill="none" stroke="#3a2c18" stroke-width="0.6" stroke-dasharray="2 3"/><polygon points="117.4,523.8 126.4,563.8 108.4,563.8" fill="#3a2c18" stroke="#3a2c18" stroke-width="0.7"/><polygon points="136.6,544.6 123.7,570.2 111.0,557.4" fill="#efe2c0" stroke="#3a2c18" stroke-width="0.7"/><polygon points="157.4,563.8 117.4,572.8 117.4,554.8" fill="#3a2c18" stroke="#3a2c18" stroke-width="0.7"/><polygon points="136.6,583.0 111.0,570.2 123.7,557.4" fill="#efe2c0" stroke="#3a2c18" stroke-width="0.7"/><polygon points="117.4,603.8 108.4,563.8 126.4,563.8" fill="#3a2c18" stroke="#3a2c18" stroke-width="0.7"/><polygon points="98.1,583.0 111.0,557.4 123.7,570.2" fill="#efe2c0" stroke="#3a2c18" stroke-width="0.7"/><polygon points="77.4,563.8 117.4,554.8 117.4,572.8" fill="#3a2c18" stroke="#3a2c18" stroke-width="0.7"/><polygon points="98.1,544.6 123.7,557.4 111.0,570.2" fill="#efe2c0" stroke="#3a2c18" stroke-width="0.7"/><circle cx="117.352" cy="563.8133333333333" r="3" fill="#3a2c18"/><text x="117.4" y="513.8" font-family="Georgia, serif" font-size="11" fill="#3a2c18" text-anchor="middle" font-weight="bold">N</text><text x="117.4" y="623.8" font-family="Georgia, serif" font-size="11" fill="#3a2c18" text-anchor="middle" font-weight="bold">S</text><text x="169.4" y="567.8" font-family="Georgia, serif" font-size="11" fill="#3a2c18" text-anchor="middle" font-weight="bold">E</text><text x="65.4" y="567.8" font-family="Georgia, serif" font-size="11" fill="#3a2c18" text-anchor="middle" font-weight="bold">O</text>
-<rect x="950" y="96" width="370" height="124" fill="#efe2c0" fill-opacity="0.88" stroke="#3a2c18" stroke-width="1.4"/>
-<rect x="953" y="99" width="364" height="118" fill="none" stroke="#3a2c18" stroke-width="0.5"/>
+<rect x="950" y="96" width="370" height="175" fill="#efe2c0" fill-opacity="0.88" stroke="#3a2c18" stroke-width="1.4"/>
+<rect x="953" y="99" width="364" height="169" fill="none" stroke="#3a2c18" stroke-width="0.5"/>
 <text x="1135.0" y="112.0" font-family="Georgia, serif" font-size="11" fill="#3a2c18" text-anchor="middle" font-weight="bold" letter-spacing="2">LÉGENDE</text>
 <line x1="960" y1="127" x2="974" y2="127" stroke="#5f4a2a" stroke-width="2"/>
 <text x="982.0" y="130.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Chaînes de montagnes (hachures gravées)</text>
@@ -345,24 +351,32 @@
 <text x="982.0" y="164.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Mers épicontinentales peu profondes (0–200 m)</text>
 <rect x="962" y="173" width="10" height="9" fill="#9aa875" stroke="#3a2c18" stroke-opacity="0.5"/>
 <text x="982.0" y="181.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Lavis de végétation tropicale sur les marges</text>
-<circle cx="967" cy="194" r="3" fill="#a5854e"/>
-<text x="982.0" y="198.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Pointillé : zones arides de l'intérieur</text>
-<rect x="962" y="207" width="10" height="9" fill="#d6b478" stroke="#3a2c18" stroke-opacity="0.5"/>
-<text x="982.0" y="215.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Terres laurentiennes (socle précambrien)</text>
-<rect x="950" y="238" width="370" height="86" fill="#efe2c0" fill-opacity="0.88" stroke="#3a2c18" stroke-width="1.4"/>
-<rect x="953" y="241" width="364" height="80" fill="none" stroke="#3a2c18" stroke-width="0.5"/>
-<text x="1135.0" y="258.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">Position vers −290 Ma : Laurentia chevauche l'équateur,</text>
-<text x="1135.0" y="274.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">face au Panthalassa. Le Groenland y est rattaché par un</text>
-<text x="1135.0" y="290.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">isthme calédonien ; Avalonia aborde la marge sud-est.</text>
-<text x="1135.0" y="306.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">Superficie ~25–26 millions de km².</text>
-<rect x="950" y="342" width="370" height="64" fill="#efe2c0" fill-opacity="0.88" stroke="#3a2c18" stroke-width="1.4"/>
-<rect x="953" y="345" width="364" height="58" fill="none" stroke="#3a2c18" stroke-width="0.5"/>
-<rect x="985" y="376" width="37" height="7" fill="#3a2c18" stroke="#3a2c18" stroke-width="0.8"/>
-<rect x="1022" y="376" width="37" height="7" fill="#efe2c0" stroke="#3a2c18" stroke-width="0.8"/>
-<rect x="1059" y="376" width="37" height="7" fill="#3a2c18" stroke="#3a2c18" stroke-width="0.8"/>
-<rect x="1096" y="376" width="37" height="7" fill="#efe2c0" stroke="#3a2c18" stroke-width="0.8"/>
-<text x="1135.0" y="362.0" font-family="Georgia, serif" font-size="9.5" fill="#3a2c18" text-anchor="middle">3 300 km (30° de longitude à l'équateur)</text>
-<text x="1135.0" y="398.0" font-family="Georgia, serif" font-size="8.5" fill="#3a2c18" text-anchor="middle" font-style="italic">Projection équirectangulaire</text>
+<rect x="962" y="190" width="10" height="9" fill="#7d9a5e" stroke="#3a2c18" stroke-opacity="0.5"/>
+<text x="982.0" y="198.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Climat humide tropical (marges sud-est)</text>
+<rect x="962" y="207" width="10" height="9" fill="#bd6f42" stroke="#3a2c18" stroke-opacity="0.5"/>
+<text x="982.0" y="215.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Climat aride (ceinture subtropicale)</text>
+<rect x="962" y="224" width="10" height="9" fill="#93a39a" stroke="#3a2c18" stroke-opacity="0.5"/>
+<text x="982.0" y="232.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Climat tempéré boréal (Groenland)</text>
+<circle cx="967" cy="245" r="3" fill="#a5854e"/>
+<text x="982.0" y="249.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Pointillé : zones arides de l'intérieur</text>
+<rect x="962" y="258" width="10" height="9" fill="#d6b478" stroke="#3a2c18" stroke-opacity="0.5"/>
+<text x="982.0" y="266.0" font-family="Georgia, serif" font-size="9.2" fill="#4a3a20" text-anchor="start">Terres laurentiennes (socle précambrien)</text>
+<rect x="950" y="289" width="370" height="118" fill="#efe2c0" fill-opacity="0.88" stroke="#3a2c18" stroke-width="1.4"/>
+<rect x="953" y="292" width="364" height="112" fill="none" stroke="#3a2c18" stroke-width="0.5"/>
+<text x="1135.0" y="309.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">Position vers −290 Ma : Laurentia chevauche l'équateur,</text>
+<text x="1135.0" y="325.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">face au Panthalassa. Le Groenland y est rattaché par un</text>
+<text x="1135.0" y="341.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">isthme calédonien ; Avalonia aborde la marge sud-est.</text>
+<text x="1135.0" y="357.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">Superficie ~25–26 millions de km².</text>
+<text x="1135.0" y="373.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">Climats : marges tropicales humides, intérieur aride,</text>
+<text x="1135.0" y="389.0" font-family="Georgia, serif" font-size="8.8" fill="#4a3a20" text-anchor="start">nord groenlandais tempéré.</text>
+<rect x="950" y="425" width="370" height="64" fill="#efe2c0" fill-opacity="0.88" stroke="#3a2c18" stroke-width="1.4"/>
+<rect x="953" y="428" width="364" height="58" fill="none" stroke="#3a2c18" stroke-width="0.5"/>
+<rect x="985" y="459" width="37" height="7" fill="#3a2c18" stroke="#3a2c18" stroke-width="0.8"/>
+<rect x="1022" y="459" width="37" height="7" fill="#efe2c0" stroke="#3a2c18" stroke-width="0.8"/>
+<rect x="1059" y="459" width="37" height="7" fill="#3a2c18" stroke="#3a2c18" stroke-width="0.8"/>
+<rect x="1096" y="459" width="37" height="7" fill="#efe2c0" stroke="#3a2c18" stroke-width="0.8"/>
+<text x="1135.0" y="445.0" font-family="Georgia, serif" font-size="9.5" fill="#3a2c18" text-anchor="middle">3 300 km (30° de longitude à l'équateur)</text>
+<text x="1135.0" y="481.0" font-family="Georgia, serif" font-size="8.5" fill="#3a2c18" text-anchor="middle" font-style="italic">Projection équirectangulaire</text>
 <rect x="40" y="12" width="879" height="56" fill="#efe2c0" stroke="#3a2c18" stroke-width="1.6"/>
 <rect x="44" y="16" width="871" height="48" fill="none" stroke="#3a2c18" stroke-width="0.6"/>
 <text x="479.5" y="36.0" font-family="Georgia, serif" font-size="20" fill="#3a2c18" text-anchor="middle" font-weight="bold" letter-spacing="3">LA LAURENTIA AU PERMIEN INFÉRIEN</text>

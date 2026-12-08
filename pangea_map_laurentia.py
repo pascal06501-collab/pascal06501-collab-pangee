@@ -141,6 +141,18 @@ svg.append(poly(avalonia_d, "#c9ab72", stroke=COAST, sw=1.0))
 for isl in islands_d:
     svg.append(poly(isl, "#d6b478", stroke=COAST, sw=0.9))
 
+# ---------- zones climatiques (lavis) ----------
+arid = [(-107, 24), (-110, 18), (-110, 4), (-107, -4), (-100, -7), (-94, -8),
+        (-90, -2), (-88, 4), (-89, 12), (-93, 18), (-98, 23)]
+humid = [(-78, -1), (-70, 2), (-63, 2), (-56, 3), (-50, 4), (-45, 6), (-41, 9),
+         (-43, 12), (-50, 11), (-58, 9), (-66, 6), (-74, 2)]
+temperate = [(-42, 31), (-38, 32), (-33, 35.5), (-28, 40), (-23, 44), (-21, 48),
+             (-26, 51), (-35, 49), (-43, 45), (-48, 40), (-52, 36), (-55, 33),
+             (-53, 31.5), (-50, 30.2), (-49.5, 29.5), (-48.5, 28), (-46, 29.3), (-44, 30.2)]
+svg.append(poly(arid, "#bd6f42", opacity=0.16))
+svg.append(poly(humid, "#7d9a5e", opacity=0.20))
+svg.append(poly(temperate, "#93a39a", opacity=0.20))
+
 # ---------- mers épicontinentales ----------
 seas = [
     ([(-106, 18), (-94, 20), (-88, 15), (-93, 9), (-103, 11)], 0.5),   # mer de l'Ouest
@@ -266,6 +278,9 @@ svg.append(text(X(-99), Y(19.5), "Rockies ancestrales", 8.5, SEP2, style="italic
 svg.append(text(X(-105.5), Y(22.8), "Sonoma", 8, SEP2, style="italic"))
 svg.append(text(X(-85), Y(1.8), "Ouachitas", 8, SEP2, style="italic"))
 svg.append(text(X(-23), Y(48.5), "Calédonides", 8.5, SEP2, style="italic", weight="bold"))
+svg.append(text(X(-94.5), Y(4.2), "ceinture aride", 8.5, "#8a4a28", style="italic"))
+svg.append(text(X(-63), Y(9.8), "ceinture humide", 8.5, "#4c5a33", style="italic"))
+svg.append(text(X(-44), Y(38), "zone tempérée", 8.5, "#55605a", style="italic"))
 
 # ---------- rose des vents ----------
 def rose(cx, cy, r=40):
@@ -291,6 +306,9 @@ lines_l = [
     (RIVER, "line", "Cours d'eau reconstitués (noms imaginaires)"),
     ("#bcd4dd", "rect", "Mers épicontinentales peu profondes (0–200 m)"),
     ("#9aa875", "rect", "Lavis de végétation tropicale sur les marges"),
+    ("#7d9a5e", "rect", "Climat humide tropical (marges sud-est)"),
+    ("#bd6f42", "rect", "Climat aride (ceinture subtropicale)"),
+    ("#93a39a", "rect", "Climat tempéré boréal (Groenland)"),
     ("#a5854e", "dot", "Pointillé : zones arides de l'intérieur"),
     ("#d6b478", "rect", "Terres laurentiennes (socle précambrien)"),
 ]
@@ -310,17 +328,19 @@ for i, (col, kind, s) in enumerate(lines_l):
 
 # note contextuelle
 ny = py + lh + 18
-svg.append(f'<rect x="{px}" y="{ny}" width="{pw}" height="86" fill="#efe2c0" fill-opacity="0.88" stroke="{SEP}" stroke-width="1.4"/>')
-svg.append(f'<rect x="{px+3}" y="{ny+3}" width="{pw-6}" height="80" fill="none" stroke="{SEP}" stroke-width="0.5"/>')
+svg.append(f'<rect x="{px}" y="{ny}" width="{pw}" height="118" fill="#efe2c0" fill-opacity="0.88" stroke="{SEP}" stroke-width="1.4"/>')
+svg.append(f'<rect x="{px+3}" y="{ny+3}" width="{pw-6}" height="112" fill="none" stroke="{SEP}" stroke-width="0.5"/>')
 notes = ["Position vers −290 Ma : Laurentia chevauche l'équateur,",
          "face au Panthalassa. Le Groenland y est rattaché par un",
          "isthme calédonien ; Avalonia aborde la marge sud-est.",
-         "Superficie ~25–26 millions de km²."]
+         "Superficie ~25–26 millions de km².",
+         "Climats : marges tropicales humides, intérieur aride,",
+         "nord groenlandais tempéré."]
 for i, s in enumerate(notes):
     svg.append(text(px + pw / 2, ny + 20 + i * 16, s, 8.8, "#4a3a20", "start" if i == 0 else "start"))
 
 # échelle
-sy = ny + 104
+sy = ny + 136
 svg.append(f'<rect x="{px}" y="{sy}" width="{pw}" height="64" fill="#efe2c0" fill-opacity="0.88" stroke="{SEP}" stroke-width="1.4"/>')
 svg.append(f'<rect x="{px+3}" y="{sy+3}" width="{pw-6}" height="58" fill="none" stroke="{SEP}" stroke-width="0.5"/>')
 for i in range(4):

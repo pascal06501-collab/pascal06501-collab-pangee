@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 780" font-family="Georgia, serif">
+<defs>
+<linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#2a6ba0"/><stop offset="0.5" stop-color="#1d5787"/>
+  <stop offset="1" stop-color="#164a75"/>
+</linearGradient>
+<radialGradient id="abyss" cx="0.5" cy="0.5" r="0.7">
+  <stop offset="0" stop-color="#123f66" stop-opacity="0.55"/>
+  <stop offset="1" stop-color="#123f66" stop-opacity="0"/>
+</radialGradient>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+  <rect width="6" height="6" fill="#b8934f"/>
+  <line x1="0" y1="0" x2="0" y2="6" stroke="#7a5a2e" stroke-width="1.6"/>
+</pattern>
+</defs>
+<rect width="1280" height="780" fill="#f4efe4"/>
+<rect x="40" y="70" width="1200" height="640" fill="url(#ocean)" stroke="#333" stroke-width="2"/>
+<ellipse cx="223" cy="479" rx="260" ry="200" fill="url(#abyss)"/>
+<ellipse cx="1140" cy="390" rx="150" ry="170" fill="url(#abyss)"/>
+<line x1="140.0" y1="70" x2="140.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="240.0" y1="70" x2="240.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="340.0" y1="70" x2="340.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="440.0" y1="70" x2="440.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="540.0" y1="70" x2="540.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="640.0" y1="70" x2="640.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="740.0" y1="70" x2="740.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="840.0" y1="70" x2="840.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="940.0" y1="70" x2="940.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="1040.0" y1="70" x2="1040.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="1140.0" y1="70" x2="1140.0" y2="710" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="40" y1="603.3" x2="1240" y2="603.3" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="40" y1="496.7" x2="1240" y2="496.7" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="40" y1="283.3" x2="1240" y2="283.3" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="40" y1="176.7" x2="1240" y2="176.7" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+<line x1="40" y1="390.0" x2="1240" y2="390.0" stroke="#ffe9b0" stroke-opacity="0.65" stroke-width="1.4" stroke-dasharray="10 6"/>
+<text x="48.0" y="384.0" font-family="Georgia, serif" font-size="9" fill="#ffe9b0" text-anchor="start">Équateur</text>
+<polygon points="706.7,290.4 773.3,276.2 840.0,269.1 906.7,269.1 956.7,276.2 990.0,297.6 1023.3,304.7 1073.3,311.8 1140.0,333.1 1236.7,340.2 1236.7,382.9 1140.0,375.8 1073.3,368.7 1023.3,354.4 986.7,350.9 960.0,347.3 933.3,340.2 906.7,333.1 860.0,318.9 813.3,304.7 773.3,297.6 740.0,301.1" fill="#4a8cbf" stroke="none" stroke-width="1.2" fill-opacity="0.5" />
+<polygon points="740.0,322.4 790.0,318.9 840.0,333.1 890.0,350.9 933.3,365.1 960.0,372.2 976.7,368.7 976.7,414.9 946.7,407.8 923.3,390.0 900.0,379.3 873.3,372.2 856.7,361.6 833.3,347.3 806.7,347.3 773.3,347.3 746.7,329.6" fill="#6fb0d6" stroke="none" stroke-width="1.2" fill-opacity="0.85" />
+<polygon points="766.7,205.1 806.7,215.8 820.0,187.3 786.7,173.1 750.0,187.3" fill="#a9cfe4" stroke="none" stroke-width="1.2" fill-opacity="0.75" />
+<polygon points="260.0,297.6 290.0,347.3 310.0,379.3 326.7,400.7 336.7,386.4 313.3,358.0 283.3,318.9 270.0,290.4" fill="#a9cfe4" stroke="none" stroke-width="1.2" fill-opacity="0.75" />
+<polygon points="740.0,354.4 790.0,361.6 823.3,358.0 813.3,340.2 766.7,333.1 736.7,340.2" fill="#a9cfe4" stroke="none" stroke-width="1.2" fill-opacity="0.75" />
+<polygon points="440.0,574.9 480.0,589.1 506.7,599.8 493.3,617.6 446.7,603.3" fill="#a9cfe4" stroke="none" stroke-width="1.2" fill-opacity="0.75" />
+<polygon points="1040.0,567.8 1090.0,585.6 1133.3,603.3 1106.7,624.7 1053.3,603.3" fill="#a9cfe4" stroke="none" stroke-width="1.2" fill-opacity="0.75" />
+<polygon points="400.0,361.6 373.3,397.1 383.3,443.3 406.7,496.7 420.0,550.0 410.0,585.6 400.0,596.2 446.7,596.2 506.7,614.0 573.3,624.7 640.0,631.8 723.3,624.7 806.7,628.2 890.0,624.7 956.7,617.6 1023.3,624.7 1090.0,628.2 1140.0,617.6 1166.7,603.3 1156.7,560.7 1150.0,525.1 1140.0,489.6 1126.7,446.9 1110.0,432.7 1076.7,436.2 1046.7,446.9 1020.0,464.7 1000.0,439.8 990.0,432.7 966.7,418.4 946.7,407.8 923.3,390.0 900.0,379.3 873.3,372.2 856.7,361.6 833.3,347.3 806.7,347.3 766.7,340.2 723.3,333.1 680.0,343.8 640.0,350.9 590.0,358.0 540.0,365.1 490.0,368.7 440.0,368.7" fill="#c9a26a" stroke="#8a6b3d" stroke-width="1.2" />
+<polygon points="300.0,290.4 286.7,326.0 296.7,368.7 323.3,390.0 356.7,397.1 393.3,390.0 433.3,382.9 473.3,375.8 500.0,361.6 513.3,336.7 500.0,304.7 473.3,283.3 446.7,269.1 460.0,247.8 493.3,226.4 533.3,212.2 566.7,205.1 580.0,226.4 550.0,244.2 520.0,258.4 493.3,276.2 466.7,283.3 433.3,279.8 400.0,276.2 360.0,279.8 326.7,279.8" fill="#d6b478" stroke="#8a6b3d" stroke-width="1.2" />
+<polygon points="493.3,361.6 540.0,354.4 593.3,340.2 633.3,329.6 626.7,315.3 580.0,326.0 533.3,336.7 486.7,347.3" fill="#c9ab72" stroke="#8a6b3d" stroke-width="1.0" />
+<polygon points="620.0,212.2 653.3,233.6 693.3,240.7 740.0,233.6 786.7,219.3 806.7,194.4 793.3,169.6 746.7,155.3 693.3,148.2 646.7,162.4 613.3,183.8" fill="#d0ac6e" stroke="#8a6b3d" stroke-width="1.2" />
+<polygon points="900.0,169.6 933.3,190.9 1000.0,190.9 1053.3,176.7 1093.3,155.3 1106.7,126.9 1080.0,98.4 1013.3,84.2 946.7,91.3 900.0,119.8 886.7,148.2" fill="#cfa96f" stroke="#8a6b3d" stroke-width="1.2" />
+<polygon points="846.7,212.2 873.3,233.6 913.3,240.7 946.7,226.4 940.0,198.0 900.0,187.3 860.0,194.4" fill="#dcc190" stroke="#8a6b3d" stroke-width="1.0" />
+<polygon points="820.0,198.0 833.3,219.3 846.7,247.8 853.3,276.2 860.0,297.6 873.3,294.0 866.7,262.0 853.3,233.6 840.0,205.1 830.0,187.3" fill="url(#hatch)" stroke="#7a5a2e" stroke-width="1.0" />
+<polygon points="906.7,262.0 933.3,272.7 953.3,258.4 933.3,244.2 910.0,247.8" fill="#dcc79a" stroke="#8a6b3d" stroke-width="1.0" />
+<polygon points="960.0,276.2 976.7,279.8 980.0,265.6 963.3,262.0" fill="#dcc79a" stroke="#8a6b3d" stroke-width="1.0" />
+<polygon points="983.3,297.6 1013.3,311.8 1046.7,304.7 1063.3,286.9 1046.7,269.1 1013.3,272.7 986.7,279.8" fill="#e0c894" stroke="#8a6b3d" stroke-width="1.0" />
+<polygon points="973.3,333.1 1000.0,347.3 1033.3,343.8 1053.3,329.6 1040.0,311.8 1013.3,315.3 983.3,318.9" fill="#e0c894" stroke="#8a6b3d" stroke-width="1.0" />
+<polygon points="963.3,361.6 990.0,375.8 1013.3,382.9 1023.3,368.7 1000.0,354.4 976.7,350.9" fill="#e0c894" stroke="#8a6b3d" stroke-width="1.0" />
+<polygon points="733.3,304.7 773.3,297.6 813.3,304.7 860.0,318.9 906.7,333.1 946.7,347.3 966.7,354.4 986.7,358.0 976.7,368.7 960.0,372.2 933.3,365.1 890.0,350.9 840.0,333.1 790.0,318.9 740.0,322.4 726.7,315.3" fill="#b7995e" stroke="#8a6b3d" stroke-width="1.0" />
+<path d="M 506.7 354.4 L 533.3 333.1 L 560.0 297.6 L 580.0 262.0 L 600.0 233.6 L 633.3 212.2 L 666.7 190.9 L 700.0 176.7" fill="none" stroke="#7a4a22" stroke-width="2.4" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 520.0 347.3 L 560.0 340.2 L 600.0 333.1 L 640.0 318.9 L 680.0 304.7 L 720.0 290.4" fill="none" stroke="#7a4a22" stroke-width="2.4" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 830.0 194.4 L 843.3 226.4 L 853.3 262.0 L 863.3 294.0" fill="none" stroke="#7a4a22" stroke-width="2.4" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 423.3 560.7 L 473.3 585.6 L 556.7 603.3 L 656.7 610.4 L 773.3 606.9 L 873.3 603.3" fill="none" stroke="#7a4a22" stroke-width="2.4" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 233.3 212.2 C 200.0 318.9, 213.3 443.3, 253.3 532.2" fill="none" stroke="#0d3352" stroke-width="2.2" stroke-dasharray="7 5" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 456.7 653.1 C 623.3 685.1, 823.3 685.1, 973.3 656.7" fill="none" stroke="#0d3352" stroke-width="2.2" stroke-dasharray="7 5" stroke-opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1106.7,78.2 1108.1,82.2 1112.4,82.4 1109.1,85.0 1110.2,89.1 1106.7,86.7 1103.1,89.1 1104.3,85.0 1101.0,82.4 1105.2,82.2" fill="#fdf6d8" stroke="#333" stroke-width="1"/>
+<text x="1106.7" y="101.6" font-family="Georgia, serif" font-size="10" fill="#fdf6d8" text-anchor="middle" font-weight="bold">Pôle Nord</text>
+<polygon points="706.7,640.0 708.1,644.0 712.4,644.1 709.1,646.8 710.2,650.9 706.7,648.5 703.1,650.9 704.3,646.8 701.0,644.1 705.2,644.0" fill="#fdf6d8" stroke="#333" stroke-width="1"/>
+<text x="718.7" y="642.9" font-family="Georgia, serif" font-size="10" fill="#3a2c14" text-anchor="start" font-weight="bold">Pôle Sud</text>
+<text x="623.3" y="507.3" font-family="Georgia, serif" font-size="21" fill="#5b3d16" text-anchor="middle" font-weight="bold" letter-spacing="3">G O N D W A N A</text>
+<text x="400.0" y="340.2" font-family="Georgia, serif" font-size="15" fill="#4a3212" text-anchor="middle" font-weight="bold">Laurentia</text>
+<text x="686.7" y="190.9" font-family="Georgia, serif" font-size="13" fill="#4a3212" text-anchor="middle" font-weight="bold">Baltica</text>
+<text x="993.3" y="141.1" font-family="Georgia, serif" font-size="14" fill="#4a3212" text-anchor="middle" font-weight="bold">Sibérie</text>
+<text x="896.7" y="212.2" font-family="Georgia, serif" font-size="9.5" fill="#4a3212" text-anchor="middle">Kazakhstania</text>
+<text x="806.7" y="173.1" font-family="Georgia, serif" font-size="9" fill="#5b3d16" text-anchor="middle">Oural</text>
+<text x="930.0" y="256.7" font-family="Georgia, serif" font-size="8.5" fill="#4a3212" text-anchor="middle">Tarim</text>
+<text x="970.0" y="285.1" font-family="Georgia, serif" font-size="7.5" fill="#4a3212" text-anchor="middle">Qaidam</text>
+<text x="1023.3" y="286.9" font-family="Georgia, serif" font-size="9.5" fill="#4a3212" text-anchor="middle">Chine du Nord</text>
+<text x="1013.3" y="327.8" font-family="Georgia, serif" font-size="9.5" fill="#4a3212" text-anchor="middle">Chine du Sud</text>
+<text x="993.3" y="366.9" font-family="Georgia, serif" font-size="8.5" fill="#4a3212" text-anchor="middle">Indochine</text>
+<text x="743.3" y="288.7" font-family="Georgia, serif" font-size="9.5" fill="#3d2f14" text-anchor="middle" font-weight="bold">Blocs cimmériens</text>
+<text x="560.0" y="349.1" font-family="Georgia, serif" font-size="8.5" fill="#4a3212" text-anchor="middle">Avalonia</text>
+<text x="213.3" y="489.6" font-family="Georgia, serif" font-size="20" fill="#cfe4f2" text-anchor="middle" font-weight="bold" letter-spacing="4" fill-opacity="0.95">P A N T H A L A S S A</text>
+<text x="213.3" y="446.9" font-family="Georgia, serif" font-size="10.5" fill="#cfe4f2" text-anchor="middle" font-style="italic" fill-opacity="0.95">océan global — plaines abyssales à 4–6 km de fond</text>
+<text x="893.3" y="301.1" font-family="Georgia, serif" font-size="14" fill="#eaf4fb" text-anchor="middle" font-style="italic" font-weight="bold">Paléo-Téthys</text>
+<text x="893.3" y="318.9" font-family="Georgia, serif" font-size="9" fill="#dceefb" text-anchor="middle" font-style="italic">bassin central à 2–4 km ; marges &lt; 200 m</text>
+<text x="916.7" y="377.6" font-family="Georgia, serif" font-size="9.5" fill="#0e3a5c" text-anchor="middle" font-style="italic" font-weight="bold">Néotéthys (naissance)</text>
+<text x="920.0" y="393.6" font-family="Georgia, serif" font-size="8.5" fill="#0e3a5c" text-anchor="middle" font-style="italic">rifting : 0,1 à 1,5 km</text>
+<text x="253.3" y="560.7" font-family="Georgia, serif" font-size="9" fill="#0d3352" text-anchor="middle" font-style="italic">fosses de subduction</text>
+<path d="M 873.3 358.0 C 906.7 365.1, 940.0 372.2, 966.7 382.9" fill="none" stroke="#0e3a5c" stroke-width="1.4" stroke-opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="966.7,382.9 960.0,374.4 958.0,385.7" fill="#0e3a5c" opacity="0.8"/>
+<rect x="56" y="96" width="252" height="213" rx="6" fill="#0f3d63" fill-opacity="0.72" stroke="#cfe4f2" stroke-opacity="0.5"/>
+<text x="182.0" y="115.0" font-family="Georgia, serif" font-size="11.5" fill="#f4efe4" text-anchor="middle" font-weight="bold">Repères chiffrés (ordres de grandeur)</text>
+<rect x="66" y="126" width="9" height="9" fill="#4a8cbf" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="134.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Paléo-Téthys : golfe de 5 000–8 000 km</text>
+<text x="82.0" y="151.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">      × 2 000–4 000 km ; centre 2–4 km</text>
+<rect x="66" y="160" width="9" height="9" fill="#6fb0d6" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="168.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Néotéthys : chenal de rifting naissant</text>
+<text x="82.0" y="185.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">      (quelques centaines à 1 500 km)</text>
+<rect x="66" y="194" width="9" height="9" fill="#a9cfe4" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="202.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Mers épicontinentales : 0 à 200 m</text>
+<rect x="66" y="211" width="9" height="9" fill="#c9a26a" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="219.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Gondwana : ~100 millions de km²</text>
+<rect x="66" y="228" width="9" height="9" fill="#d6b478" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="236.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Laurentia : ~25–26 millions de km²</text>
+<rect x="66" y="245" width="9" height="9" fill="#d0ac6e" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="253.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Baltica : ~6–8 millions de km²</text>
+<rect x="66" y="262" width="9" height="9" fill="#cfa96f" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="270.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Sibérie : ~6–7 millions de km²</text>
+<rect x="66" y="279" width="9" height="9" fill="#e0c894" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="287.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Chine du N. et du S. : ~1,5–2 M km² chacun</text>
+<rect x="66" y="296" width="9" height="9" fill="#b7995e" stroke="#000" stroke-opacity="0.3"/>
+<text x="82.0" y="304.0" font-family="Georgia, serif" font-size="9.2" fill="#eaf4fb" text-anchor="start">Blocs cimmériens : lanières de 500–1 500 km</text>
+<line x1="56" y1="692" x2="156" y2="692" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="56" y1="687" x2="56" y2="697" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="156" y1="687" x2="156" y2="697" stroke="#1a1a1a" stroke-width="2"/>
+<text x="172.0" y="696.0" font-family="Georgia, serif" font-size="9.5" fill="#1a1a1a" text-anchor="start">3 300 km (30° de longitude à l'équateur)</text>
+<text x="640.0" y="34.0" font-family="Georgia, serif" font-size="22" fill="#2b1d0c" text-anchor="middle" font-weight="bold" letter-spacing="2">LA PANGÉE À −290 Ma</text>
+<text x="640.0" y="54.0" font-family="Georgia, serif" font-size="12" fill="#5a4a30" text-anchor="middle" font-style="italic">Permien inférieur (Artinskien) — reconstitution schématique, projection équirectangulaire</text>
+</svg>

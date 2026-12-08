@@ -81,15 +81,16 @@ svg.append(f'<rect x="{MX}" y="{MY}" width="{MW}" height="{MH}" fill="url(#seaG)
 laurentia = [
     (-108, 26), (-110, 20), (-109, 12), (-106, 4), (-102, -2), (-97, -6), (-92, -8),
     (-87, -6), (-82, -3), (-76, 0), (-70, 2), (-63, 2), (-56, 3), (-50, 4), (-45, 6),
-    (-41, 9), (-38, 13), (-39, 18), (-42, 23), (-47, 27), (-53, 30), (-60, 31),
-    (-68, 31), (-76, 30), (-84, 29), (-92, 28), (-100, 28),
+    (-41, 9), (-38, 13), (-39, 18), (-42, 23), (-46, 26), (-47, 27.5),
+    (-45.5, 28.6), (-44.5, 30), (-42, 31),
+    (-38, 32), (-33, 35.5), (-28, 40), (-23, 44), (-21, 48), (-26, 51),
+    (-35, 49), (-43, 45), (-48, 40), (-52, 36), (-55, 33), (-53, 31.5), (-50, 30.2),
+    (-49.5, 29.5), (-48.5, 28),
+    (-54, 28.3), (-60, 28.8), (-66, 29.3), (-72, 29.8), (-78, 29.2), (-86, 28.2),
+    (-94, 27.8), (-102, 27.8),
 ]
-greenland = [
-    (-56, 34), (-50, 39), (-42, 45), (-34, 49), (-26, 51), (-21, 48), (-24, 43),
-    (-30, 39), (-36, 35), (-42, 32), (-48, 31), (-53, 31),
-]
-avalonia = [(-44, 6), (-32, 8), (-20, 11), (-10, 13), (-8, 17), (-14, 19), (-24, 17),
-            (-34, 14), (-46, 10)]
+avalonia = [(-38, 1), (-26, 3), (-14, 6), (-4, 8), (-2, 12), (-8, 14), (-18, 12),
+            (-28, 9), (-40, 5)]
 island1 = [(-115, 1), (-111, 2), (-112, -1), (-116, -2)]
 island2 = [(-118, 8), (-115, 9), (-116, 6), (-119, 5)]
 
@@ -114,24 +115,28 @@ def perturb(points, amp, seed, step=0.7, closed=True):
     return out
 
 laurentia_d = perturb(laurentia, 0.38, 11)
-greenland_d = perturb(greenland, 0.30, 12)
 avalonia_d = perturb(avalonia, 0.24, 13)
 islands_d = [perturb(i, 0.18, 20 + j) for j, i in enumerate([island1, island2])]
 
 # ---------- lavis de végétation tropicale (marges sud/est) ----------
 green1 = [(-70, 2), (-63, 2), (-56, 3), (-50, 4), (-45, 6), (-47, 8), (-56, 7), (-64, 5)]
-green2 = [(-84, 29), (-76, 30), (-68, 31), (-70, 28), (-80, 27)]
+green2 = [(-84, 28.2), (-76, 28.8), (-68, 29.2), (-70, 26.8), (-80, 26.4)]
 for g in (green1, green2):
     svg.append(poly(g, "#9aa875", opacity=0.35))
 
 # ---------- filets de côte ----------
-for pts in [laurentia_d, greenland_d, avalonia_d] + islands_d:
+for pts in [laurentia_d, avalonia_d] + islands_d:
     for wd, op in [(13, 0.10), (10.5, 0.14), (8, 0.19), (5.5, 0.26), (3, 0.36)]:
         svg.append(poly(pts, "none", stroke=SEA_LINE, sw=wd, opacity=op))
 
+# détroit avalonien (mer peu profonde entre la côte et Avalonia)
+strait = [(-46, 5.5), (-41, 8), (-38, 12), (-39, 16), (-44, 18.5), (-38, 15),
+          (-30, 12.5), (-22, 10.5), (-14, 9), (-8, 10), (-4, 9.5), (-9, 5),
+          (-18, 3), (-28, 1), (-37, -0.5), (-42, 2)]
+svg.append(poly(strait, "#bcd4dd", opacity=0.5, stroke="#8fb2bd", sw=0.5))
+
 # ---------- terres ----------
 svg.append(poly(laurentia_d, "#d6b478", stroke=COAST, sw=1.2))
-svg.append(poly(greenland_d, "#d6b478", stroke=COAST, sw=1.2))
 svg.append(poly(avalonia_d, "#c9ab72", stroke=COAST, sw=1.0))
 for isl in islands_d:
     svg.append(poly(isl, "#d6b478", stroke=COAST, sw=0.9))
@@ -139,7 +144,7 @@ for isl in islands_d:
 # ---------- mers épicontinentales ----------
 seas = [
     ([(-106, 18), (-94, 20), (-88, 15), (-93, 9), (-103, 11)], 0.5),   # mer de l'Ouest
-    ([(-92, 30), (-76, 31), (-66, 30), (-70, 27), (-84, 27)], 0.5),    # mer boréale
+    ([(-84, 30), (-76, 30.5), (-68, 30), (-65, 29), (-69, 26), (-72, 22), (-75, 19), (-79, 21.5), (-83, 26)], 0.5),  # mer boréale
     ([(-92, -4), (-84, -3), (-80, 0), (-86, 1), (-91, 0)], 0.5),       # mer ouachitale
 ]
 for pts, op in seas:
@@ -218,8 +223,8 @@ rivers = [
     ([(-96, 14), (-90, 12), (-86, 10), (-82, 8), (-79, -0.5)], "fleuve des Ozarks", (-89, 10.8)),
     ([(-92, 15), (-88, 11.5), (-86.5, 9.5)], "", None, None, True),
     ([(-28, 16), (-34, 10), (-40, 6), (-47, 4)], "fleuve des Appalaches", (-33, 10.5), -50),
-    ([(-84, 20), (-82, 25), (-78, 28.5), (-75, 29.5)], "fleuve boréal", (-81, 23.5), 70),
-    ([(-104, 22), (-100, 26), (-94, 29), (-88, 30)], "fleuve du Mackenzie ancien", (-99, 25.5), 30),
+    ([(-86, 22), (-83, 24), (-79, 23), (-76, 20.5)], "fleuve boréal", (-82.5, 22.5), 40),
+    ([(-104, 22), (-100, 26), (-95, 29), (-90, 29.5), (-83, 28.8)], "fleuve du Mackenzie ancien", (-99, 25.5), 30),
     ([(-60, 26), (-56, 20), (-52, 14), (-49, 9), (-46, 5.5)], "fleuve laurentien", (-55.5, 17.5), -70),
     ([(-40, 44), (-38, 38), (-42, 33.5), (-43.5, 32.5)], "fleuve groenlandais", (-37.5, 38.5), -70),
 ]
@@ -247,12 +252,12 @@ svg.append(f'<polygon points="{X(-70):.1f},{MY+4} {X(-71.5):.1f},{MY+10} {X(-68.
 # ---------- libellés ----------
 svg.append(text(X(-73), Y(16), "L A U R E N T I A", 24, "#4a3312", weight="bold", spacing="4"))
 svg.append(text(X(-36), Y(42), "Groenland", 12, "#4a3312", weight="bold", style="italic"))
-svg.append(text(X(-23), Y(12.5), "Avalonia", 9, "#4a3312", style="italic"))
+svg.append(text(X(-19), Y(7), "Avalonia", 9, "#4a3312", style="italic"))
 svg.append(text(X(-127), Y(18), "O C É A N   P A N T H A L A S S A", 14, "#55705f", style="italic", weight="bold", spacing="2", rotate=-90))
 svg.append(text(X(-112), Y(-8.5), "fosses de subduction", 9, "#5c4a2e", style="italic"))
 svg.append(text(X(-113.5), Y(5.5), "arc insulaire", 8, "#4a3312", style="italic"))
 svg.append(text(X(-97), Y(17.5), "mer de l'Ouest", 8.5, "#3f6b85", style="italic"))
-svg.append(text(X(-78), Y(29.5), "mer boréale", 8.5, "#3f6b85", style="italic"))
+svg.append(text(X(-75), Y(24.5), "mer boréale", 8.5, "#3f6b85", style="italic"))
 svg.append(text(X(-86), Y(-4.8), "mer ouachitale", 8.5, "#3f6b85", style="italic"))
 svg.append(text(X(-31), Y(33.5), "suture calédonienne", 8.5, SEP2, style="italic"))
 svg.append(text(X(-30.5), Y(31.2), "(vers Baltica →)", 8, SEP2, style="italic"))
@@ -308,9 +313,9 @@ ny = py + lh + 18
 svg.append(f'<rect x="{px}" y="{ny}" width="{pw}" height="86" fill="#efe2c0" fill-opacity="0.88" stroke="{SEP}" stroke-width="1.4"/>')
 svg.append(f'<rect x="{px+3}" y="{ny+3}" width="{pw-6}" height="80" fill="none" stroke="{SEP}" stroke-width="0.5"/>')
 notes = ["Position vers −290 Ma : Laurentia chevauche l'équateur,",
-         "face au Panthalassa. Soudée à la Baltica et à l'Avalonia",
-         "par les chaînes calédonienne et appalachienne ;",
-         "superficie ~25–26 millions de km²."]
+         "face au Panthalassa. Le Groenland y est rattaché par un",
+         "isthme calédonien ; Avalonia aborde la marge sud-est.",
+         "Superficie ~25–26 millions de km²."]
 for i, s in enumerate(notes):
     svg.append(text(px + pw / 2, ny + 20 + i * 16, s, 8.8, "#4a3a20", "start" if i == 0 else "start"))
 

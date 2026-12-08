@@ -138,6 +138,20 @@ for pts in (gondwana_d, madagascar_d):
 svg.append(poly(gondwana_d, "#d3b988", stroke=COAST, sw=1.2))
 svg.append(poly(madagascar_d, "#d6ba8a", stroke=COAST, sw=1.0))
 
+# ---------- zones climatiques (lavis bornés aux terres) ----------
+svg.append(f'<clipPath id="landclip"><polygon points="{P(gondwana_d)}"/>'
+           f'<polygon points="{P(madagascar_d)}"/></clipPath>')
+svg.append('<g clip-path="url(#landclip)">')
+for lat_a, lat_b, col, op in [(25, -10, "#7d9a5e", 0.20),
+                              (-10, -25, "#bd6f42", 0.16),
+                              (-25, -40, "#c8c184", 0.20),
+                              (-40, -58, "#b3c2ae", 0.24),
+                              (-58, -82, "#a9bdc7", 0.35)]:
+    y1, y2 = Y(lat_a), Y(lat_b)
+    svg.append(f'<rect x="{MX}" y="{y1:.1f}" width="{MW}" height="{y2 - y1:.1f}"'
+               f' fill="{col}" fill-opacity="{op}"/>')
+svg.append('</g>')
+
 # ---------- mers épicontinentales & détroits ----------
 seas = [
     ([(0, 10), (14, 12), (20, 10), (12, 7), (2, 8)], 0.55),
@@ -320,6 +334,11 @@ svg.append(text(X(15), Y(-20.8), "Chaîne du Damara", 8.5, SEP2, style="italic",
 svg.append(text(X(-45.5), Y(-13.2), "Socle brésilien", 8.5, SEP2, style="italic"))
 svg.append(text(X(34), Y(-23.5), "Ceinture du", 8, SEP2, style="italic"))
 svg.append(text(X(34), Y(-26.2), "Mozambique", 8, SEP2, style="italic"))
+svg.append(text(X(-30), Y(-66), "inlandsis glaciaire", 8.5, "#41525c", style="italic"))
+svg.append(text(X(58), Y(-48), "zone froide humide", 8.5, "#4c5a4a", style="italic"))
+svg.append(text(X(48), Y(-40), "zone tempérée", 8.5, "#6a5a2e", style="italic"))
+svg.append(text(X(112), Y(-16), "ceinture aride", 8.5, "#8a4a28", style="italic"))
+svg.append(text(X(-25), Y(3), "zone tropicale humide", 8.5, "#4c5a33", style="italic"))
 
 # ---------- rose des vents ----------
 def rose(cx, cy, r=42):
@@ -346,6 +365,9 @@ lines_l = [
     ("#bcd4dd", "rect", "Mers épicontinentales et détroits peu profonds (0–200 m)"),
     ("#9aa875", "rect", "Lavis de végétation tropicale sur les marges"),
     ("#a5854e", "dot", "Pointillé : zones arides de l'intérieur"),
+    ("#a9bdc7", "rect", "Climat glaciaire : inlandsis polaire et franges"),
+    ("#7d9a5e", "rect", "Climat tropical humide des marges nord"),
+    ("#bd6f42", "rect", "Ceinture aride subtropicale (dunes et évaporites)"),
     ("#8fc0d4", "rect", "Néotéthys : chenal de rifting en ouverture"),
 ]
 lh = 22 + 17 * len(lines_l)
@@ -382,15 +404,22 @@ svg.append(text(W / 2, cy0 + 45, "il y a 290 millions d'années — côtes, fleu
 # ---------- cadre + graduations ----------
 svg.append(f'<rect x="{MX}" y="{MY}" width="{MW}" height="{MH}" fill="none" stroke="{SEP}" stroke-width="2"/>')
 svg.append(f'<rect x="{MX-6}" y="{MY-6}" width="{MW+12}" height="{MH+12}" fill="none" stroke="{SEP}" stroke-width="1"/>')
-for lon in range(-60, 180, 30):
+for lon in range(-80, 180, 10):
+    t = 4 if lon % 30 == 0 else 2.5
     for yy in (MY, MY + MH):
-        svg.append(f'<line x1="{X(lon):.1f}" y1="{yy-4}" x2="{X(lon):.1f}" y2="{yy+4}" stroke="{SEP}" stroke-width="1"/>')
+        svg.append(f'<line x1="{X(lon):.1f}" y1="{yy-t}" x2="{X(lon):.1f}" y2="{yy+t}" stroke="{SEP}" stroke-width="1"/>')
+for lon in range(-60, 180, 30):
     lbl = f"{abs(lon)}°{'E' if lon > 0 else 'O' if lon < 0 else ''}"
     svg.append(text(X(lon), MY + MH + 16, lbl, 8, SEP))
+    svg.append(text(X(lon), MY - 11, lbl, 8, SEP))
+for lat in range(20, -81, -10):
+    t = 4 if lat % 20 == 0 else 2.5
+    for xx in (MX, MX + MW):
+        svg.append(f'<line x1="{xx-t}" y1="{Y(lat):.1f}" x2="{xx+t}" y2="{Y(lat):.1f}" stroke="{SEP}" stroke-width="1"/>')
 for lat in [20, 0, -20, -40, -60, -80]:
-    svg.append(f'<line x1="{MX-4}" y1="{Y(lat):.1f}" x2="{MX+4}" y2="{Y(lat):.1f}" stroke="{SEP}" stroke-width="1"/>')
     lbl = f"{abs(lat)}°{'N' if lat > 0 else 'S' if lat < 0 else ''}"
     svg.append(text(MX - 10, Y(lat) + 3, lbl, 8, SEP, "end"))
+    svg.append(text(MX + MW + 8, Y(lat) + 3, lbl, 8, SEP, "start"))
 
 svg.append(f'<rect width="{W}" height="{H}" fill="url(#vign)"/>')
 svg.append("</svg>")

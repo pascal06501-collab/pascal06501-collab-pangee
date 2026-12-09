@@ -101,3 +101,31 @@ Panthalassa) ou les marges australiennes du Gondwana échappent au couloir téth
 Le grand tour panthalassien le plus long (côtes opposées du Gondwana et de la
 Laurentia, ~29 400 km) représente près des trois quarts de la circonférence
 terrestre (~40 000 km) : environ 134 jours de voile marchande, 65 jours à la vapeur.
+
+## 4. Franchissements maritimes les plus courts (détails)
+
+Distances minimales à vol de mouette entre côtes, calculées sur la même
+reconstruction (côtes densifiées à 0,25°).
+
+### Avalonia — distance minimale vers chaque terre
+
+| Terre voisine | Distance minimale |
+|---|---|
+| Laurentia | ~0 km — quasi soudée (suture appalachienne en formation ; notée 0†) |
+| Gondwana | ~200 km — le plus court franchissement maritime réel d'Avalonia |
+| Baltica | ~2 700 km |
+| Blocs cimmériens | ~3 000 km |
+| Kazakhstania | ~6 800 km |
+| Sibérie | ~8 100 km |
+| Tarim | ~8 400 km |
+| Chine du Nord / du Sud / Indochine | ~10 800–10 900 km |
+
+### Sibumasu (extrémité orientale du ruban cimmérien) — distances minimales
+
+| Terre voisine | Distance minimale |
+|---|---|
+| Indochine | ~10 km — simple détroit ; quelques heures de navigation à 1850 |
+| Chine du Sud | ~500 km |
+| Gondwana | ~850 km |
+| Chine du Nord | ~1 700 km |
+| Tarim | ~2 400 km |

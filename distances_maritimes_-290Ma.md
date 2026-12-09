@@ -129,3 +129,57 @@ reconstruction (côtes densifiées à 0,25°).
 | Gondwana | ~850 km |
 | Chine du Nord | ~1 700 km |
 | Tarim | ~2 400 km |
+
+## 5. Conditions de la navigation à vapeur vers 1850
+
+Hypothèses retenues dans le tableau des jours de navigation : **voile ~220 km/j**
+(5 nœuds moyens tout compris, alizés compris) et **vapeur ~450 km/j** (~10 nœuds,
+paquebot à hélice), sans compter les temps d'escale.
+
+### Vitesse par génération de navires
+
+| Génération | Période | Vitesse moyenne | Soit km/jour |
+|---|---|---|---|
+| Premiers roues à aubes | 1820–1835 | 6–8 nœuds | 250–350 km/j |
+| Paquebots à roues matures (*Great Western*, 1838) | 1838–1850 | 8–10 nœuds | 330–450 km/j |
+| Hélice + coque en fer (*Great Britain*, 1843) | 1843–1860 | 10–12 nœuds | 450–530 km/j |
+
+Les 450 km/j retenus correspondent à un bon paquebot à hélice de 1850 (≈ 10 nœuds) ;
+les meilleurs pointent à 11–12 nœuds sur des routes courtes et bien ravitaillées.
+
+### Autonomie — le facteur limitant
+
+- Consommation de 20 à 60 tonnes de charbon par jour selon la taille ; le charbon
+  embarqué rogne d'autant la capacité marchande.
+- **Rayon d'action réaliste sans recharbonnage : ~3 500 à 6 000 km** (8 à 14 jours
+  de mer). La traversée de l'Atlantique (~4 800 km, *Great Western*, 1838) marque
+  la démonstration de faisabilité avec marge.
+- Au-delà, navigation **en relais**, avec stations de recharbonnage tous les
+  3 000–4 000 km (modèle des compagnies de l'époque : Gibraltar, Malte, Aden…).
+
+### Contraintes techniques
+
+- Roues à aubes sensibles à la mer forte, remplacées par l'hélice (fiable dès 1843) ;
+- Chaudières à l'eau de mer : entartrage, nettoyages fréquents, pannes courantes ;
+- Économie : la vapeur est rentable pour courrier et passagers ; le fret de masse
+  reste à la voile. Navires mixtes (voilure auxiliaire) courants.
+
+### Traduction sur les routes de la carte (−290 Ma)
+
+- **Voile** : pas de limite d'autonomie, mais dépendance aux alizés — au Permien,
+  cellules de Hadley puissantes et alizés vigoureux : les routes téthysiennes
+  est–ouest tropicales étaient idéales.
+- **Vapeur** : étapes téthysiennes et recharbonnages :
+
+| Étape (via Téthys) | Distance | Durée vapeur | Escales charbon |
+|---|---|---|---|
+| Baltica → Cimmériens | 1 800 km | 4 j | 0 |
+| Laurentia → Cimmériens | 4 700 km | 11 j | 1 (prudence) |
+| Gondwana → Laurentia | 5 400 km | 12 j | 1–2 |
+| Laurentia → Indochine | 12 000 km | 27 j | 3–4 (détroits calédoniens, golfe paléotéthysien, archipel cimmérien) |
+
+- Ajouter environ ½ à 1 jour par escale de recharbonnage.
+- Le charbon existe à −290 Ma : l'essentiel des grands bassins houillers est déjà
+  formé (carbonifère) en Laurentia, Baltica et sur le Gondwana indien et australien —
+  des stations de recharbonnage sur les îles cimmériennes ou les marges variques
+  seraient plausibles dans cette reconstruction.
